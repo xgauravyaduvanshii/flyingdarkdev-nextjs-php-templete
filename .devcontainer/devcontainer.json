@@ -1,0 +1,18 @@
+{
+  "name": "Nextjs + PHP Fullstack",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "frontend",
+  "workspaceFolder": "/workspace/frontend",
+  "overrideCommand": false,
+
+  "postCreateCommand": "npm install",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "DEVSENSE.phptools-vscode",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}
